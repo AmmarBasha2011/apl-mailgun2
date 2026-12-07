@@ -2,7 +2,7 @@
   "name": "mailgun2",
   "package": "mailgun2",
   "version": "1.0.0",
-  "title": "مكتبة mailgun2 — مكتبة mailgun2 للغة APL للغة APL",
+  "title": "مكتبة mailgun2 للغة APL",
   "description": "مكتبة mailgun2 للغة APL. كلمات عربية للغة APL تلف حزمة mailgun2.",
   "entry": "mailgun2_funcs.py",
   "license": "PSF-2.0",
